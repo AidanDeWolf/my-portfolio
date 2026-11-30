@@ -28,10 +28,9 @@ st.page_link(
     label="Dashboard"
 )
 
-st.subheader("Future Work")
 st.page_link(
     "pages/4_Future.py",
-    label="Future"
+    label="Future Work"
 )
 
 st.page_link(
