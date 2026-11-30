@@ -38,3 +38,9 @@ st.page_link(
     "pages/5_CO_Air_Quality_Dashboard.py",
     label="Colorado Air Quality Dashboard"
 )
+
+st.page_link(
+    "pages/6_Network.py",
+    label="Network"
+)
+
