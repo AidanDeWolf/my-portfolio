@@ -57,8 +57,6 @@ most_connected = [p for p, value in degree.items() if value == max(degree.values
 
 # Summary cards.
 st.caption(f"Undirected graph · {G.number_of_nodes()} people · {G.number_of_edges()} friendships")
-if G.number_of_edges() != 10:
-    st.info("The assignment says 10 connections, but the provided list contains 16. All 16 are included here.")
 
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("People", G.number_of_nodes())
